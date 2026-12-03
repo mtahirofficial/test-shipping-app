@@ -2,6 +2,7 @@
   "name": "test-shipping-app",
   "private": true,
   "scripts": {
+    "prebuild": "prisma generate && prisma migrate deploy",
     "build": "react-router build",
     "dev": "shopify app dev",
     "config:link": "shopify app config link",
