@@ -1,0 +1,1 @@
+-- Initial MySQL schema is created by the preceding migration.

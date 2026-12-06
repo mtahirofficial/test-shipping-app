@@ -79,10 +79,11 @@ For more information on the Shopify Dev MCP please read [the documentation](http
 
 ### Application Storage
 
-This template uses [Prisma](https://www.prisma.io/) to store session data, by default using an [SQLite](https://www.sqlite.org/index.html) database.
+This template uses [Prisma](https://www.prisma.io/) to store Shopify session data in MySQL. The `DATABASE_URL` environment variable must contain a MySQL connection URL, for example `mysql://USER:PASSWORD@HOST:3306/DATABASE` (URL encode special characters in credentials).
 The database is defined as a Prisma schema in `prisma/schema.prisma`.
 
-This use of SQLite works in production if your app runs as a single instance.
+Create the MySQL database and configure `DATABASE_URL` in local and deployment environments before running `npm run setup` or deploying. Existing SQLite sessions are not copied automatically; shops can reauthenticate after migration, or migrate the `Session` rows separately before switching traffic.
+
 The database that works best for you depends on the data your app needs and how it is queried.
 Here’s a short list of databases providers that provide a free tier to get started:
 

@@ -2,7 +2,7 @@
 
 client_id = "311571a056208c80fd66fa604d731de7"
 name = "test-shipping-app"
-application_url = "https://shipping.logicsarcade.com"
+application_url = "https://finding-normally-subaru-disciplines.trycloudflare.com"
 embedded = true
 
 [build]
@@ -50,7 +50,7 @@ api_version = "2027-01"
 scopes = "write_products,write_metaobjects,write_metaobject_definitions"
 
 [auth]
-redirect_urls = [ "https://shipping.logicsarcade.com/api/auth" ]
+redirect_urls = [ "https://finding-normally-subaru-disciplines.trycloudflare.com/api/auth" ]
 
 [product.metafields.app.demo_info]
 type = "single_line_text_field"
